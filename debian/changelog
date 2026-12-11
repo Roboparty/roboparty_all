@@ -1,3 +1,10 @@
+roboparty-all (1.4.3-1) stable; urgency=medium
+
+  * Require roboparty-start (>= 1.4.4) for the WiFi AP feature.
+  * Add hostapd, dnsmasq-base and iptables dependencies.
+
+ -- RoboParty <2321901849@qq.com>  Fri, 11 Dec 2026 00:00:00 +0800
+
 roboparty-all (1.4.2-1) stable; urgency=medium
 
   * Add roboparty-rp-head dependency.
